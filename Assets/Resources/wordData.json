@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {
+      "name": "Animals",
+      "words": ["ELEPHANT", "TIGER", "MONKEY", "DOLPHIN", "LION", "HORSE", "GIRAFFE", "BEAR"]
+    },
+    {
+      "name": "Fruits",
+      "words": ["APPLE", "BANANA", "CHERRY", "MANGO", "ORANGE", "GRAPE", "PINEAPPLE", "PEAR"]
+    },
+    {
+      "name": "Movies",
+      "words": ["AVATAR", "INCEPTION", "TITANIC", "GLADIATOR", "JOKER", "FROZEN", "BATMAN", "SPIDERMAN"]
+    },
+    {
+      "name": "Countries",
+      "words": ["CANADA", "BRAZIL", "JAPAN", "GERMANY", "INDIA", "FRANCE", "CHINA", "EGYPT"]
+    }
+  ]
+}
